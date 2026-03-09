@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branding Lab | Design, Print & Corporate Uniform Services</title>
+    <meta name="description"
+        content="Professional design, print, and corporate uniform services. Creative branding solutions tailored to your business needs.">
+    <meta name="keywords"
+        content="branding, design, print, corporate uniforms, logo design, business cards, brand identity">
+    <meta name="author" content="Branding Lab">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#1a365d',
+                        'brand-blue-light': '#2d4a8a',
+                        'brand-gray': '#f8fafc',
+                        'brand-gray-dark': '#64748b',
+                        'brand-accent': '#3b82f6'
+                    },
+                    fontFamily: {
+                        'heading': ['Manrope', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif']
+                    },
+                    borderRadius: {
+                        'xl': '1rem',
+                        '2xl': '1.5rem'
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px rgba(0, 0, 0, 0.08)',
+                        'soft-hover': '0 8px 30px rgba(0, 0, 0, 0.12)',
+                        'card': '0 6px 20px rgba(26, 54, 93, 0.1)'
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '88': '22rem',
+                        '128': '32rem'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            transition: transform 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            transition: transform 0.2s ease;
+        }
+
+
+
+        .image-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .image-hover:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+
+<body class="font-body text-gray-800 bg-white">
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="font-heading font-bold text-2xl">
+                        <span class="text-gray-900">Branding</span>
+                        <span class="bg-brand-blue text-white px-3 py-1 rounded-full text-lg ml-1">LAB</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home"
+                        class="font-medium text-gray-700 hover:text-brand-blue transition-colors duration-200">Home</a>
+                    <a href="#print"
+                        class="font-medium text-gray-700 hover:text-brand-blue transition-colors duration-200">Print</a>
+                    <a href="#gallery"
+                        class="font-medium text-gray-700 hover:text-brand-blue transition-colors duration-200">Gallery</a>
+                    <a href="#portfolio" id="nav-portfolio"
+                        class="font-medium text-gray-700 hover:text-brand-blue transition-colors duration-200">Portfolio</a>
+                    <a href="#services"
+                        class="font-medium text-gray-700 hover:text-brand-blue transition-colors duration-200">Services</a>
+                    <a href="#contact"
+                        class="bg-brand-blue text-white px-6 py-2 rounded-full font-medium hover:bg-brand-blue-light transition-colors duration-200">Get
+                        Quote</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-gray-100">
+                <div class="flex flex-col space-y-4 mt-4">
+                    <a href="#home" class="font-medium text-gray-700 hover:text-brand-blue py-2">Home</a>
+                    <a href="#print" class="font-medium text-gray-700 hover:text-brand-blue py-2">Print</a>
+                    <a href="#gallery" class="font-medium text-gray-700 hover:text-brand-blue py-2">Gallery</a>
+                    <a href="#portfolio" class="font-medium text-gray-700 hover:text-brand-blue py-2">Portfolio</a>
+                    <a href="#services" class="font-medium text-gray-700 hover:text-brand-blue py-2">Services</a>
+                    <a href="#contact"
+                        class="bg-brand-blue text-white px-6 py-2 rounded-full font-medium text-center">Get Quote</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="py-16 md:py-24 bg-brand-gray">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <!-- Logo in Hero -->
+                <div class="mb-8">
+                    <div class="inline-flex items-center justify-center">
+                        <h1 class="font-heading font-bold text-4xl md:text-6xl text-gray-900">
+                            Branding
+                            <span
+                                class="bg-brand-blue text-white px-4 py-2 md:px-6 md:py-3 rounded-full text-3xl md:text-5xl ml-2 md:ml-3">LAB</span>
+                        </h1>
+                    </div>
+                </div>
+
+                <!-- Main Headline -->
+                <h2 class="font-heading font-bold text-3xl md:text-5xl lg:text-6xl text-gray-900 mb-6">
+                    Your Brand, Perfectly Crafted.
+                </h2>
+
+                <!-- Subheading -->
+                <p class="text-xl md:text-2xl text-gray-600 mb-12 max-w-2xl mx-auto">
+                    Design, print, and uniforms tailored to your business needs.
+                </p>
+
+                <!-- Service Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mt-12">
+                    <!-- Design Card -->
+                    <div
+                        class="service-card bg-brand-blue text-white p-8 rounded-2xl shadow-card hover:shadow-soft-hover transition-all duration-300">
+                        <div class="mb-4">
+                            <i class="fas fa-palette text-3xl mb-4"></i>
+                            <h3 class="font-heading font-bold text-2xl mb-3">Design</h3>
+                            <p class="text-brand-gray opacity-90">Creative logos and visuals that speak.</p>
+                        </div>
+                    </div>
+
+                    <!-- Print Card -->
+                    <div
+                        class="service-card bg-brand-blue text-white p-8 rounded-2xl shadow-card hover:shadow-soft-hover transition-all duration-300">
+                        <div class="mb-4">
+                            <i class="fas fa-print text-3xl mb-4"></i>
+                            <h3 class="font-heading font-bold text-2xl mb-3">Print</h3>
+                            <p class="text-brand-gray opacity-90">Custom layouts made just for you.</p>
+                        </div>
+                    </div>
+
+                    <!-- Uniforms Card -->
+                    <div
+                        class="service-card bg-brand-blue text-white p-8 rounded-2xl shadow-card hover:shadow-soft-hover transition-all duration-300">
+                        <div class="mb-4">
+                            <i class="fas fa-tshirt text-3xl mb-4"></i>
+                            <h3 class="font-heading font-bold text-2xl mb-3">Uniforms</h3>
+                            <p class="text-brand-gray opacity-90">Fresh ideas in every project.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Print Section -->
+    <section id="print" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <!-- Left Column - Content -->
+                <div>
+                    <h2 class="font-heading font-bold text-4xl md:text-5xl text-gray-900 mb-6">
+                        Print
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Fresh designs brought to life with crisp, quality printing.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-brand-blue mr-3"></i>
+                            <span class="text-gray-700">High-quality materials and finishes</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-brand-blue mr-3"></i>
+                            <span class="text-gray-700">Precision color matching</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-brand-blue mr-3"></i>
+                            <span class="text-gray-700">Fast turnaround times</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Image Grid -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-4">
+                        <img src="./Branding%20lab%20images/branding%20lab%20banner.jpg"
+                            alt="Business card design with modern typography"
+                            class="w-full h-64 object-cover rounded-2xl shadow-soft image-hover" loading="lazy" />
+                        <img src="./Branding%20lab%20images/branding%20lab%20storefront%20example.jpg"
+                            alt="Brochure layout with clean design"
+                            class="w-full h-48 object-cover rounded-2xl shadow-soft image-hover" loading="lazy" />
+                    </div>
+                    <div class="space-y-4 pt-8">
+                        <img src="./Branding%20lab%20images/curabliss1.jpg" alt="Stationery set with coordinated design"
+                            class="w-full h-48 object-cover rounded-2xl shadow-soft image-hover" loading="lazy" />
+                        <img src="./Branding%20lab%20images/curabliss2.jpg" alt="Marketing materials display"
+                            class="w-full h-64 object-cover rounded-2xl shadow-soft image-hover" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 md:py-24 bg-brand-gray">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+                <!-- Left Column - Content -->
+                <div>
+                    <h2 class="font-heading font-bold text-4xl md:text-5xl text-gray-900 mb-6">
+                        Gallery
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Snapshots of our design, print, and uniform projects.
+                    </p>
+                    <p class="text-gray-600 mb-8">
+                        Explore our portfolio of successful branding projects that have helped businesses establish
+                        their identity and stand out in competitive markets.
+                    </p>
+                    <button id="open-portfolio"
+                        class="inline-flex items-center text-brand-blue font-medium hover:text-brand-blue-light group">
+                        View full portfolio
+                        <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                </div>
+
+                <!-- Right Column - Two Column Layout for Safari Compatibility -->
+                <div class="flex flex-col md:flex-row gap-6">
+                    <!-- Left Column - 3 images -->
+                    <div class="flex-1 flex flex-col gap-6">
+                        <div class="break-inside-avoid">
+                            <img src="./Branding%20lab%20images/curabliss3.jpg"
+                                alt="Brand identity board with logo variations"
+                                class="w-full rounded-2xl shadow-soft image-hover" loading="lazy" />
+                        </div>
+                        <div class="break-inside-avoid">
+                            <img src="./Branding%20lab%20images/curabliss4.jpg" alt="Corporate uniform display"
+                                class="w-full rounded-2xl shadow-soft image-hover" loading="lazy" />
+                        </div>
+                        <div class="break-inside-avoid">
+                            <img src="./Branding%20lab%20images/PHOTO-2026-02-16-16-36-46.jpg"
+                                alt="Printed marketing materials" class="w-full rounded-2xl shadow-soft image-hover"
+                                loading="lazy" />
+                        </div>
+                    </div>
+                    <!-- Right Column - 2 images (including the long one) -->
+                    <div class="flex-1 flex flex-col gap-6">
+                        <div class="break-inside-avoid">
+                            <img src="./Branding%20lab%20images/PHOTO-2026-02-16-16-36-47.jpg"
+                                alt="Creative workspace with design tools"
+                                class="w-full rounded-2xl shadow-soft image-hover" loading="lazy" />
+                        </div>
+                        <div class="break-inside-avoid">
+                            <img src="./Branding%20lab%20images/PHOTO-2026-02-16-16-36-48.jpg"
+                                alt="Branded apparel collection" class="w-full rounded-2xl shadow-soft image-hover"
+                                loading="lazy" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Full Screen Overlay -->
+    <div id="portfolio-overlay"
+        class="fixed inset-0 z-[100] bg-white transform translate-y-full transition-transform duration-500 ease-in-out overflow-y-auto hidden">
+        <div class="sticky top-0 bg-white/80 backdrop-blur-md z-10 border-b border-gray-100">
+            <div class="container mx-auto px-4 py-6 flex justify-between items-center">
+                <h2 class="font-heading font-bold text-3xl text-gray-900 border-l-4 border-brand-blue pl-4">Curated
+                    Portfolio</h2>
+                <button id="close-portfolio" class="p-2 hover:bg-gray-100 rounded-full transition-colors">
+                    <i class="fas fa-times text-2xl text-gray-600"></i>
+                </button>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="container mx-auto px-4 pb-6">
+                <div class="flex flex-wrap gap-4" id="portfolio-filters">
+                    <button data-filter="all"
+                        class="portfolio-filter-btn active px-6 py-2 rounded-full border border-brand-blue bg-brand-blue text-white font-medium transition-all">All
+                        Projects</button>
+                    <button data-filter="design"
+                        class="portfolio-filter-btn px-6 py-2 rounded-full border border-gray-200 hover:border-brand-blue transition-all">Design</button>
+                    <button data-filter="print"
+                        class="portfolio-filter-btn px-6 py-2 rounded-full border border-gray-200 hover:border-brand-blue transition-all">Print</button>
+                    <button data-filter="uniforms"
+                        class="portfolio-filter-btn px-6 py-2 rounded-full border border-gray-200 hover:border-brand-blue transition-all">Uniforms</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-4 py-12">
+            <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolios images will be injected here via JS -->
+            </div>
+        </div>
+
+        <!-- Footer in Overlay -->
+        <div class="bg-brand-gray py-12 border-t border-gray-200">
+            <div class="container mx-auto px-4 text-center">
+                <p class="text-xl text-gray-600 mb-8">Inspired by these works? Let's create yours.</p>
+                <a href="#contact" id="portfolio-cta-btn"
+                    class="bg-brand-blue text-white px-10 py-4 rounded-full font-heading font-bold text-lg shadow-soft hover:shadow-soft-hover transition-all inline-block">Start
+                    Project</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-4xl md:text-5xl text-gray-900 mb-6">
+                    Our Services
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive branding solutions to elevate your business presence across all touchpoints.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+                <!-- Design Services -->
+                <div class="bg-brand-gray p-8 rounded-2xl shadow-soft">
+                    <div class="mb-6">
+                        <div class="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-pencil-alt text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-2xl text-gray-900 mb-4">Design</h3>
+                        <p class="text-gray-600 mb-6">Creative visual solutions that communicate your brand's essence.
+                        </p>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Logo Design & Brand Identity</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Marketing Materials Design</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Social Media Assets</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Website & Digital Design</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Print Services -->
+                <div class="bg-brand-gray p-8 rounded-2xl shadow-soft">
+                    <div class="mb-6">
+                        <div class="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-print text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-2xl text-gray-900 mb-4">Print</h3>
+                        <p class="text-gray-600 mb-6">High-quality printing services for all your business needs.</p>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Business Cards & Stationery</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Flyers & Brochures</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Large Format Printing</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Packaging & Labels</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Uniform Services -->
+                <div class="bg-brand-gray p-8 rounded-2xl shadow-soft">
+                    <div class="mb-6">
+                        <div class="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-tshirt text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-2xl text-gray-900 mb-4">Uniforms</h3>
+                        <p class="text-gray-600 mb-6">Professional apparel solutions that represent your brand.</p>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Corporate Uniforms</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Branded Apparel</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Custom Embroidery</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-blue mt-1 mr-3"></i>
+                            <span class="text-gray-700">Event Apparel</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-16 md:py-24 bg-brand-blue">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="font-heading font-bold text-4xl md:text-5xl text-white mb-6">
+                    Let's Build Your Brand Together
+                </h2>
+                <p class="text-xl text-white opacity-90 mb-10 max-w-2xl mx-auto">
+                    Ready to elevate your brand with professional design, print, and uniform solutions? Get in touch for
+                    a customized quote.
+                </p>
+                <a href="#contact-form"
+                    class="cta-button inline-block bg-white text-brand-blue px-10 py-4 rounded-full font-heading font-bold text-lg shadow-soft hover:shadow-soft-hover transition-all duration-200">
+                    Request a Quote
+                </a>
+                <p class="text-white opacity-80 mt-8 text-sm">
+                    Response within 24 hours • No obligation • Custom solutions
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="font-heading font-bold text-2xl">
+                            <span class="text-white">Branding</span>
+                            <span class="bg-white text-brand-blue px-3 py-1 rounded-full text-lg ml-1">LAB</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Professional branding solutions through design, print, and corporate uniform services. We help
+                        businesses establish strong visual identities.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home"
+                                class="text-gray-400 hover:text-white transition-colors duration-200">Home</a></li>
+                        <li><a href="#print" class="text-gray-400 hover:text-white transition-colors duration-200">Print
+                                Services</a></li>
+                        <li><a href="#gallery"
+                                class="text-gray-400 hover:text-white transition-colors duration-200">Gallery</a></li>
+                        <li><a href="#services"
+                                class="text-gray-400 hover:text-white transition-colors duration-200">All Services</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-gray-400 mt-1 mr-3"></i>
+                            <span class="text-gray-400">123 Design Street, Creative City</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone text-gray-400 mt-1 mr-3"></i>
+                            <span class="text-gray-400">+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope text-gray-400 mt-1 mr-3"></i>
+                            <span class="text-gray-400">hello@brandinglab.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-500 text-sm">
+                    © 2024 Branding Lab. All rights reserved. | <a href="#"
+                        class="hover:text-gray-400 transition-colors duration-200">Privacy Policy</a> • <a href="#"
+                        class="hover:text-gray-400 transition-colors duration-200">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Define data at the beginning
+        const servicesData = {
+            "design": {
+                "title": "Design",
+                "description": "Creative logos and visuals that speak.",
+                "services": [
+                    "Logo Design & Brand Identity",
+                    "Marketing Materials Design",
+                    "Social Media Assets",
+                    "Website & Digital Design"
+                ]
+            },
+            "print": {
+                "title": "Print",
+                "description": "Custom layouts made just for you.",
+                "services": [
+                    "Business Cards & Stationery",
+                    "Flyers & Brochures",
+                    "Large Format Printing",
+                    "Packaging & Labels"
+                ]
+            },
+            "uniforms": {
+                "title": "Uniforms",
+                "description": "Fresh ideas in every project.",
+                "services": [
+                    "Corporate Uniforms",
+                    "Branded Apparel",
+                    "Custom Embroidery",
+                    "Event Apparel"
+                ]
+            }
+        };
+
+        const galleryImages = [
+            { "id": 1, "src": "./Branding%20lab%20images/curabliss3.jpg", "alt": "Brand identity board with logo variations" },
+            { "id": 2, "src": "./Branding%20lab%20images/curabliss4.jpg", "alt": "Corporate uniform display" },
+            { "id": 3, "src": "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-46.jpg", "alt": "Printed marketing materials" },
+            { "id": 4, "src": "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-47.jpg", "alt": "Creative workspace with design tools" },
+            { "id": 5, "src": "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-48.jpg", "alt": "Branded apparel collection" }
+        ];
+
+        // Mobile menu functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', function () {
+                    mobileMenu.classList.toggle('hidden');
+                    const icon = mobileMenuButton.querySelector('i');
+                    if (icon.classList.contains('fa-bars')) {
+                        icon.classList.remove('fa-bars');
+                        icon.classList.add('fa-times');
+                    } else {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                });
+            }
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        // Close mobile menu if open
+                        if (!mobileMenu.classList.contains('hidden')) {
+                            mobileMenu.classList.add('hidden');
+                            const icon = mobileMenuButton.querySelector('i');
+                            icon.classList.remove('fa-times');
+                            icon.classList.add('fa-bars');
+                        }
+
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Add hover effects to service cards
+            const serviceCards = document.querySelectorAll('.service-card');
+            serviceCards.forEach(card => {
+                card.addEventListener('mouseenter', function () {
+                    this.style.transform = 'translateY(-8px)';
+                });
+
+                card.addEventListener('mouseleave', function () {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Add hover effects to CTA button
+            const ctaButton = document.querySelector('.cta-button');
+            if (ctaButton) {
+                ctaButton.addEventListener('mouseenter', function () {
+                    this.style.transform = 'scale(1.05)';
+                });
+
+                ctaButton.addEventListener('mouseleave', function () {
+                    this.style.transform = 'scale(1)';
+                });
+            }
+
+            // Add hover effects to images
+            const images = document.querySelectorAll('.image-hover');
+            images.forEach(img => {
+                img.addEventListener('mouseenter', function () {
+                    this.style.transform = 'scale(1.02)';
+                    this.style.boxShadow = '0 12px 40px rgba(0, 0, 0, 0.15)';
+                });
+
+                img.addEventListener('mouseleave', function () {
+                    this.style.transform = 'scale(1)';
+                    this.style.boxShadow = '';
+                });
+            });
+
+            // Lazy loading for images
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            img.src = img.dataset.src;
+                            img.classList.remove('lazy');
+                            observer.unobserve(img);
+                        }
+                    });
+                });
+
+                document.querySelectorAll('img[data-src]').forEach(img => {
+                    imageObserver.observe(img);
+                });
+            }
+            // Portfolio Overlay Logic
+            const portfolioOverlay = document.getElementById('portfolio-overlay');
+            const openPortfolioBtn = document.getElementById('open-portfolio');
+            const navPortfolioBtn = document.getElementById('nav-portfolio');
+            const closePortfolioBtn = document.getElementById('close-portfolio');
+            const portfolioGrid = document.getElementById('portfolio-grid');
+            const filterBtns = document.querySelectorAll('.portfolio-filter-btn');
+
+            const allImages = [
+                { src: "./Branding%20lab%20images/curabliss1.jpg", cat: "design", title: "Visual Brand Concept" },
+                { src: "./Branding%20lab%20images/curabliss2.jpg", cat: "print", title: "Editorial Layout" },
+                { src: "./Branding%20lab%20images/curabliss3.jpg", cat: "design", title: "Identity Guidelines" },
+                { src: "./Branding%20lab%20images/curabliss4.jpg", cat: "uniforms", title: "Staff Apparel" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-46.jpg", cat: "print", title: "Premium Stationery" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-47.jpg", cat: "design", title: "Creative Workspace" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-48.jpg", cat: "uniforms", title: "Textile Branding" },
+                { src: "./Branding%20lab%20images/branding%20lab%20banner.jpg", cat: "design", title: "Marketing Banner" },
+                { src: "./Branding%20lab%20images/branding%20lab%20storefront%20example.jpg", cat: "print", title: "Retail Display" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-21.jpg", cat: "print", title: "Packaging Design" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-21%203.jpg", cat: "print", title: "Box Prototype" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-21%204.jpg", cat: "print", title: "Unboxing Experience" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-22.jpg", cat: "uniforms", title: "Safety Apparel" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-22%204.jpg", cat: "uniforms", title: "Workwear Series" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-22%205.jpg", cat: "uniforms", title: "Industrial Print" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-23.jpg", cat: "design", title: "Logo Concepts" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-23%204.jpg", cat: "design", title: "Brand Exploration" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-23%205.jpg", cat: "design", title: "Sketch to Vector" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-24.jpg", cat: "print", title: "Brochure Detail" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-24%202.jpg", cat: "print", title: "Finishing Proof" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-37-24%203.jpg", cat: "print", title: "Material Palette" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-46%202.jpg", cat: "print", title: "Double Spread" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-46%203.jpg", cat: "print", title: "Print Texture" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-47%202.jpg", cat: "design", title: "Interface Focus" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-47%203.jpg", cat: "design", title: "Asset Pipeline" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-47%204.jpg", cat: "design", title: "Vector Precision" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-47%205.jpg", cat: "design", title: "High-Fi Output" },
+                { src: "./Branding%20lab%20images/PHOTO-2026-02-16-16-36-48%202.jpg", cat: "uniforms", title: "Embroidery Detail" }
+            ];
+
+            function renderPortfolio(filter = 'all') {
+                const filtered = filter === 'all' ? allImages : allImages.filter(img => img.cat === filter);
+                portfolioGrid.innerHTML = filtered.map((img, idx) => `
+                    <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-square shadow-soft hover:shadow-soft-hover transition-all duration-500 transform hover:-translate-y-2 opacity-0 translate-y-4 animate-fade-up" style="animation-delay: ${idx * 50}ms; animation-fill-mode: forwards;">
+                        <img src="${img.src}" alt="${img.title}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <span class="text-xs font-bold uppercase tracking-widest text-brand-accent mb-2 block">${img.cat}</span>
+                                <h4 class="text-xl font-bold font-heading">${img.title}</h4>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            function togglePortfolio(show) {
+                if (show) {
+                    portfolioOverlay.classList.remove('hidden');
+                    setTimeout(() => {
+                        portfolioOverlay.classList.remove('translate-y-full');
+                        document.body.style.overflow = 'hidden';
+                        renderPortfolio();
+                    }, 50);
+                } else {
+                    portfolioOverlay.classList.add('translate-y-full');
+                    document.body.style.overflow = '';
+                    setTimeout(() => portfolioOverlay.classList.add('hidden'), 500);
+                }
+            }
+
+            openPortfolioBtn?.addEventListener('click', () => togglePortfolio(true));
+            navPortfolioBtn?.addEventListener('click', (e) => {
+                e.preventDefault();
+                togglePortfolio(true);
+            });
+            closePortfolioBtn?.addEventListener('click', () => togglePortfolio(false));
+            document.getElementById('portfolio-cta-btn').addEventListener('click', () => togglePortfolio(false));
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-brand-blue', 'text-white', 'active');
+                        b.classList.add('bg-transparent', 'text-gray-700');
+                    });
+                    this.classList.add('bg-brand-blue', 'text-white', 'active');
+                    renderPortfolio(this.dataset.filter);
+                });
+            });
+
+            // Add simple fade-up animation keyframes via JS
+            const styleSheet = document.createElement("style");
+            styleSheet.innerText = `
+                @keyframes fade-up {
+                    from { opacity: 0; transform: translateY(20px); }
+                    to { opacity: 1; transform: translateY(0); }
+                }
+                .animate-fade-up { animation: fade-up 0.6s ease-out; }
+            `;
+            document.head.appendChild(styleSheet);
+        });
+    </script>
+</body>
+
+</html>
